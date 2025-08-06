@@ -1,11 +1,4 @@
 
-// import randomDice from "./images/diceUnknown.png";
-// import randomDice1 from "./images/dice1.png";
-// import randomDice2 from "./images/dice2.png";
-// import randomDice3 from "./images/dice3.png";
-// import randomDice4 from "./images/dice4.png";
-// import randomDice5 from "./images/dice5.png";
-// import randomDice6 from "./images/dice6.png";
 
 
 
@@ -44,7 +37,7 @@ let player2TotalPoints = 0;
 
 //handles winning event
 const winner = () => {
-  if (player1TotalPoints >= 40) {
+  if (player1TotalPoints >= 100) {
     console.log("winner: player 1")
     rollDice.disabled = true;
     holdScore.disabled = true;
@@ -52,7 +45,7 @@ const winner = () => {
     player2Box.style.backgroundColor = "#c08793";
     player1.style.color = "white";
     player1.innerText = "WINNER😇";
-  } else if (player2TotalPoints >= 40) {
+  } else if (player2TotalPoints >= 100) {
     console.log("winner: player 2")
     rollDice.disabled = true;
     holdScore.disabled = true;

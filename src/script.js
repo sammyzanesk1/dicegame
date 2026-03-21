@@ -50,8 +50,8 @@ const winner = (random) => {
     player1.style.color = "white";
     player1.innerText = "P1 WINS🎉🎉🎉";
     player2.innerText = "P2 LOST😭😭😭";
-    current1.innerText = "FINAL SCORE  🎉"
-    current2.innerText = "FINAL SCORE 😭"
+    current1.innerText = "FINAL POINTS  🎉"
+    current2.innerText = "FINAL POINTS 😭"
     player1currentScore.innerText = player1TotalPoints;
     player2currentScore.innerText = player2TotalPoints;
     
@@ -67,8 +67,8 @@ const winner = (random) => {
     player1.innerText = "P1 LOST😭😭😭";
     player1currentScore.innerText = player1TotalPoints;
     player2currentScore.innerText = player2TotalPoints;
-    current1.innerText = "FINAL SCORE 😭"
-    current2.innerText = "FINAL SCORE 🎉"
+    current1.innerText = "FINAL POINTS 😭"
+    current2.innerText = "FINAL POINTS 🎉"
   } else {
     console.log("no winner", player1TotalPoints, player2TotalPoints)
     return``
@@ -152,8 +152,8 @@ function start() {
 
   player2TotalPoints = 0;
 
-  player1.innerText = "PLAYER 1";
-  player2.innerText = "PLAYER 2";
+  player1.innerText = "P1 RACE TO 100 POINTS";
+  player2.innerText = "P2 RACE TO 100 POINTS";
 
   player1.style.color ="black";
   player2.style.color ="black";
@@ -165,8 +165,8 @@ function start() {
   holdScore.disabled = false;
 
 
-  current1.innerText = "CURRENT SCORE"
-  current2.innerText = "CURRENT SCORE"
+  current1.innerText = "CURRENT POINTS"
+  current2.innerText = "CURRENT POINTS"
 }
 
 

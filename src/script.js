@@ -48,10 +48,10 @@ const winner = (random) => {
     player1Box.style.backgroundColor = "black";
     player2Box.style.backgroundColor = "#c08793";
     player1.style.color = "white";
-    player1.innerText = "P1 WINS😇😇😇";
+    player1.innerText = "P1 WINS🎉🎉🎉";
     player2.innerText = "P2 LOST😭😭😭";
-    current1.innerText = "WINNER  🎉"
-    current2.innerText = "LOSER  🎉"
+    current1.innerText = "FINAL SCORE  🎉"
+    current2.innerText = "FINAL SCORE 😭"
     player1currentScore.innerText = player1TotalPoints;
     player2currentScore.innerText = player2TotalPoints;
     
@@ -63,12 +63,12 @@ const winner = (random) => {
     player2Box.style.backgroundColor = "black";
     player1Box.style.backgroundColor = "#c08793";
     player2.style.color = "white";
-    player2.innerText = "P2 WINS😇😇😇";
+    player2.innerText = "P2 WINS🎉🎉🎉";
     player1.innerText = "P1 LOST😭😭😭";
-    player1currentScore.innerText = Number(player1currentScore.innerText) + random;
-    player2currentScore.innerText = Number(player1currentScore.innerText) + random;
-    current1.innerText = "LOSER  🎉"
-    current2.innerText = "WINNER  🎉"
+    player1currentScore.innerText = player1TotalPoints;
+    player2currentScore.innerText = player2TotalPoints;
+    current1.innerText = "FINAL SCORE 😭"
+    current2.innerText = "FINAL SCORE 🎉"
   } else {
     console.log("no winner", player1TotalPoints, player2TotalPoints)
     return``

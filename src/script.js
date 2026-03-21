@@ -152,8 +152,8 @@ function start() {
 
   player2TotalPoints = 0;
 
-  player1.innerText = "P1 RACE TO 100 POINTS";
-  player2.innerText = "P2 RACE TO 100 POINTS";
+  player1.innerText = "P1(100 POINTS)";
+  player2.innerText = "P2(100 POINTS)";
 
   player1.style.color ="black";
   player2.style.color ="black";

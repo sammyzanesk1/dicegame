@@ -41,7 +41,7 @@ let player2TotalPoints = 0;
 
 //handles winning event
 const winner = (random) => {
-  if (player1TotalPoints >= 20) {
+  if (player1TotalPoints >= 100) {
     console.log("winner: player 1")
     rollDice.disabled = true;
     holdScore.disabled = true;
@@ -56,7 +56,7 @@ const winner = (random) => {
     player2currentScore.innerText = player2TotalPoints;
     
     console.log(current1, current2)
-  } else if (player2TotalPoints >= 20) {
+  } else if (player2TotalPoints >= 100) {
     console.log("winner: player 2")
     rollDice.disabled = true;
     holdScore.disabled = true;
